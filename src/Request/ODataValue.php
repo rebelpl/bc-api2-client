@@ -34,6 +34,7 @@ readonly class ODataValue
             is_bool($this->value) => $this->value ? 'true' : 'false',
             is_null($this->value) => 'null',
             $this->value instanceof \DateTime => $this->value->format(self::DATETIME_FORMAT),
+            $this->value instanceof \BackedEnum => "'" . str_replace("'", "''", $this->value->value) . "'",
             default => "'" . addslashes((string)$this->value) . "'",
         };
     }
