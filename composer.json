@@ -19,8 +19,7 @@
   },
   "require-dev": {
     "rebelpl/oauth2-businesscentral": "dev-main",
-    "phpunit/phpunit": "^11.5",
-    "ext-xdebug": "*"
+    "phpunit/phpunit": "*"
   },
   "autoload": {
     "psr-4": {
