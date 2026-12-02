@@ -11,7 +11,7 @@
   ],
   "config": {
     "platform": {
-      "php": "7.2.13"
+      "php": "7.4"
     }
   },
   "require": {
@@ -24,8 +24,7 @@
     "rebelpl/oauth2-businesscentral": "dev-main"
   },
   "require-dev": {
-    "ext-xdebug": "*",
-    "phpunit/phpunit": "^8.5"
+    "phpunit/phpunit": "*"
   },
   "autoload": {
     "psr-4": {
